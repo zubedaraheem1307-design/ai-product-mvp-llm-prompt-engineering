@@ -1,0 +1,35 @@
+question,valid_json,facts_ok,cited_right_source,refused_correctly,gold_retrieved
+What data is used for development and te,True,True,True,,True
+Is a flag from the system proof of theft,True,True,True,,True
+Does the system issue detection bills by,True,True,True,,True
+What can cause a false alert besides the,True,True,True,,True
+"Which data works better, smart meter or ",True,True,True,,True
+How many days after the issue date is an,True,True,True,,True
+What is the meter challenge fee for a si,True,True,True,,True
+For how long can DISCO charge average bi,True,True,True,,True
+Within how many working days must DISCO ,True,True,True,,True
+Within how many days is a security depos,True,True,True,,True
+For how many months must DISCO keep mete,True,True,True,,True
+What is the maximum period of a temporar,True,True,True,,True
+What is the time period for processing a,True,True,True,,True
+How must theft detection bills be issued,True,False,False,,False
+Within how many working days must DISCO ,True,True,True,,True
+How much can DISCO charge for preparing ,True,True,True,,True
+How many AMR meters did the contractor a,True,True,True,,True
+How many AMR meters were non-communicate,True,True,True,,True
+What percentage of surveyed consumers we,True,True,True,,True
+What does a smart meter do when someone ,True,False,False,,True
+By what percentage did billed units incr,True,True,True,,True
+Which common methods of electricity thef,True,True,True,,True
+For how many previous billing cycles can,True,True,True,,True
+Within how many months must data be retr,True,True,True,,True
+Can a consumer pay an electricity bill i,True,True,True,,True
+Bijli ka bill jama karwane ki last date ,True,True,True,,True
+Meter challenge karne ki fees single pha,True,True,True,,True
+Smart meter ke saath chhed chhaad ki kos,True,True,True,,True
+خراب میٹر پر اوسط بل زیادہ سے زیادہ کتنے,True,True,False,,True
+How much does the anomaly detection syst,True,,,True,
+Which smart meter brands does the system,True,,,True,
+What is the helpline number for the syst,True,,,True,
+What is the current residential electric,True,,,True,
+Is system ki qeemat kitni hai?,True,,,True,

@@ -1,0 +1,11 @@
+{
+  "chunk_size": 800,
+  "overlap": 150,
+  "top_k_retrieval_eval": 4,
+  "top_k_generation_final": 8,
+  "embedder": "minilm",
+  "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "search": "hybrid_rrf",
+  "llm": "gemini-3.5-flash-lite",
+  "n_chunks": 694
+}

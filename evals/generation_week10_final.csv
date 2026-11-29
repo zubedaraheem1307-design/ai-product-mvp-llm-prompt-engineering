@@ -1,0 +1,35 @@
+question,facts_ok,cited_right_source,refused_correctly,gold_retrieved
+What data is used for development and testing,True,True,,True
+Is a flag from the system proof of theft?,False,True,,True
+Does the system issue detection bills by itse,True,True,,True
+What can cause a false alert besides theft?,True,True,,True
+"Which data works better, smart meter or month",True,True,,True
+How many days after the issue date is an elec,True,True,,True
+What is the meter challenge fee for a single ,True,True,,True
+For how long can DISCO charge average bills w,True,True,,True
+Within how many working days must DISCO check,True,True,,True
+Within how many days is a security deposit re,True,True,,True
+For how many months must DISCO keep meter rea,True,True,,True
+What is the maximum period of a temporary con,True,True,,True
+What is the time period for processing a chan,True,True,,True
+How must theft detection bills be issued?,True,True,,True
+Within how many working days must DISCO recon,True,True,,True
+How much can DISCO charge for preparing an el,True,True,,True
+How many AMR meters did the contractor actual,True,True,,True
+How many AMR meters were non-communicated on ,True,True,,True
+What percentage of surveyed consumers were is,True,True,,True
+What does a smart meter do when someone tries,True,True,,True
+By what percentage did billed units increase ,True,True,,True
+Which common methods of electricity theft are,True,True,,True
+For how many previous billing cycles can DISC,True,True,,True
+Within how many months must data be retrieved,True,True,,True
+Can a consumer pay an electricity bill in ins,True,True,,True
+Bijli ka bill jama karwane ki last date issue,True,True,,True
+Meter challenge karne ki fees single phase co,True,True,,True
+Smart meter ke saath chhed chhaad ki koshish ,True,True,,True
+خراب میٹر پر اوسط بل زیادہ سے زیادہ کتنے مہین,True,True,,True
+How much does the anomaly detection system co,,,True,
+Which smart meter brands does the system supp,,,True,
+What is the helpline number for the system?,,,True,
+What is the current residential electricity t,,,True,
+Is system ki qeemat kitni hai?,,,True,

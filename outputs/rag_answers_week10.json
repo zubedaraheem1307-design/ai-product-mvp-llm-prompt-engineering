@@ -1,0 +1,1265 @@
+[
+  {
+    "run": "baseline_k4",
+    "question": "What data is used for development and testing?",
+    "gold": "product_overview.md",
+    "answer": "For development and testing, the team uses public smart meter datasets along with simulated Pakistani consumer data [C1].",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c1"
+    ],
+    "retrieved": [
+      "product_overview.md#p1c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p19c0",
+      "product_overview.md#p1c0",
+      "product_overview.md#p1c4"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Is a flag from the system proof of theft?",
+    "gold": "product_overview.md",
+    "answer": "No, a flag from the system is not proof of theft; it is simply a lead for inspection that requires a physical check in the field.",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c2"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p62c1",
+      "product_overview.md#p1c2",
+      "detection_bill_faq.txt#p1c1",
+      "detection_bill_faq.txt#p1c2"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Does the system issue detection bills by itself?",
+    "gold": "product_overview.md",
+    "answer": "No, the system never issues a detection bill by itself.",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c3"
+    ],
+    "retrieved": [
+      "product_overview.md#p1c3",
+      "detection_bill_faq.txt#p1c0",
+      "detection_bill_faq.txt#p1c6",
+      "detection_bill_faq.txt#p1c5"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "What can cause a false alert besides theft?",
+    "gold": "product_overview.md",
+    "answer": "False alerts can be caused by innocent reasons for a drop in consumption such as a vacant house, a seasonal business, or a faulty meter, as well as by missing or wrong meter readings [C1].",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c3"
+    ],
+    "retrieved": [
+      "product_overview.md#p1c3",
+      "detection_bill_faq.txt#p1c1",
+      "product_overview.md#p1c2",
+      "detection_bill_faq.txt#p1c2"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Which data works better, smart meter or monthly readings?",
+    "gold": "product_overview.md",
+    "answer": "Frequent smart meter data works better for the system than monthly readings.",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c4"
+    ],
+    "retrieved": [
+      "product_overview.md#p1c4",
+      "agp_hesco_smart_meter_study_2024.pdf#p83c1",
+      "product_overview.md#p1c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p61c0"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "How many days after the issue date is an electricity bill due?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "The due date for the payment of electricity bills shall be within fifteen days from the issue date of the bills.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p49c4"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p49c4",
+      "nepra_consumer_service_manual_2021.pdf#p50c2",
+      "agp_hesco_smart_meter_study_2024.pdf#p85c1",
+      "nepra_consumer_service_manual_2021.pdf#p54c1"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "What is the meter challenge fee for a single phase connection?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "The meter challenge fee for a single phase connection is Rs. 500/-.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p42c1"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p42c1",
+      "nepra_consumer_service_manual_2021.pdf#p22c1",
+      "nepra_consumer_service_manual_2021.pdf#p7c3",
+      "nepra_consumer_service_manual_2021.pdf#p42c2"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "For how long can DISCO charge average bills when a meter is defective?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "A DISCO may charge bills on an average basis for a maximum period of two months when a meter is defective.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p41c0",
+      "nepra_consumer_service_manual_2021.pdf#p40c3"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p41c0",
+      "nepra_consumer_service_manual_2021.pdf#p43c2",
+      "nepra_consumer_service_manual_2021.pdf#p40c3",
+      "detection_bill_faq.txt#p1c5"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Within how many working days must DISCO check a challenged meter after the fee is paid?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "DISCO must check the accuracy of the challenged metering installation within seven working days from the date of receipt of payment of the challenge fee.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p42c2",
+      "nepra_consumer_service_manual_2021.pdf#p42c1"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p42c2",
+      "nepra_consumer_service_manual_2021.pdf#p79c3",
+      "nepra_csm_amendments_2023.pdf#p4c7",
+      "nepra_consumer_service_manual_2021.pdf#p42c1"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Within how many days is a security deposit refunded after a permanent disconnection request?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "The process of refunding the security deposit shall be carried out within thirty (30) days of receiving a request for a refund after a permanent disconnection, provided there are no outstanding dues.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p44c2"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p58c3",
+      "nepra_consumer_service_manual_2021.pdf#p44c2",
+      "nepra_consumer_service_manual_2021.pdf#p58c4",
+      "nepra_consumer_service_manual_2021.pdf#p44c1"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "For how many months must DISCO keep meter reading snapshots?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "DISCO must keep the record of meter reading snapshots for a period of twelve months so that it can be presented before NEPRA, a Court of Law, or any other competent forum if required for settling a billing dispute.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p46c2"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p46c2",
+      "nepra_consumer_service_manual_2021.pdf#p46c1",
+      "nepra_consumer_service_manual_2021.pdf#p79c3",
+      "nepra_consumer_service_manual_2021.pdf#p46c3"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "What is the maximum period of a temporary connection for a wedding?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "A temporary connection for purposes such as illumination and lighting for weddings can be provided for a specific time period not exceeding two weeks [C2, C4].",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p35c0",
+      "nepra_consumer_service_manual_2021.pdf#p36c2"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p35c1",
+      "nepra_consumer_service_manual_2021.pdf#p35c0",
+      "nepra_consumer_service_manual_2021.pdf#p37c1",
+      "nepra_consumer_service_manual_2021.pdf#p36c2"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "What is the time period for processing a change of name after the applicant completes the requirements?",
+    "gold": "nepra_csm_amendments_2023.pdf",
+    "answer": "The time period for a change of name shall be within ten days after the completion of all requirements by the applicant.",
+    "found": true,
+    "cited": [
+      "nepra_csm_amendments_2023.pdf#p3c4"
+    ],
+    "retrieved": [
+      "nepra_csm_amendments_2023.pdf#p3c4",
+      "nepra_consumer_service_manual_2021.pdf#p30c2",
+      "nepra_consumer_service_manual_2021.pdf#p18c1",
+      "nepra_consumer_service_manual_2021.pdf#p35c1"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "How must theft detection bills be issued?",
+    "gold": "nepra_csm_amendments_2023.pdf",
+    "answer": "Detection bills for registered consumers must be issued using specific methods in order of priority: first, by using previous consumption or billing history; second, based on future undisputed consumption if no previous credible consumption exists; and third, by calculating using the connected or sanctioned load, load factor, 730 hours, and the number of months [C3, C4].",
+    "found": true,
+    "cited": [
+      "detection_bill_faq.txt#p1c4",
+      "nepra_consumer_service_manual_2021.pdf#p61c0"
+    ],
+    "retrieved": [
+      "detection_bill_faq.txt#p1c0",
+      "detection_bill_faq.txt#p1c6",
+      "detection_bill_faq.txt#p1c4",
+      "nepra_consumer_service_manual_2021.pdf#p61c0"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Within how many working days must DISCO reconnect supply after the formalities are completed?",
+    "gold": "nepra_csm_amendments_2023.pdf",
+    "answer": "The DISCO shall reconnect or restore the electricity supply within four working days after the completion of codal formalities, provided the consumer applies within seven days after the expiry of the disconnection period and submits a fresh test report.",
+    "found": true,
+    "cited": [
+      "nepra_csm_amendments_2023.pdf#p4c7"
+    ],
+    "retrieved": [
+      "nepra_csm_amendments_2023.pdf#p4c7",
+      "nepra_consumer_service_manual_2021.pdf#p58c3",
+      "nepra_consumer_service_manual_2021.pdf#p55c3",
+      "nepra_consumer_service_manual_2021.pdf#p55c4"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "How much can DISCO charge for preparing an electrification design book?",
+    "gold": "nepra_csm_amendments_2023.pdf",
+    "answer": "DISCO shall charge 2% of the cost of electrification as a fee for preparing the electrification design book, with an upper cap of rupees two (02) million [C1].",
+    "found": true,
+    "cited": [
+      "nepra_csm_amendments_2023.pdf#p2c2"
+    ],
+    "retrieved": [
+      "nepra_csm_amendments_2023.pdf#p2c2",
+      "nepra_consumer_service_manual_2021.pdf#p28c2",
+      "nepra_consumer_service_manual_2021.pdf#p27c1",
+      "nepra_csm_amendments_2023.pdf#p2c3"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "How many AMR meters did the contractor actually install out of the 14,355 required?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "Out of the 14,355 required AMR meters, the contractor actually installed, tested, and commissioned only 10,655 meters [C3], while another report notes that 11,075 meters were installed [C4].",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p38c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p52c3"
+    ],
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p21c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p38c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p38c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p52c3"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "How many AMR meters were non-communicated on 30 June 2022?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "As of 30 June 2022, there were 5,683 AMR non-communicated meters due to negligence of the operational staff or other unknown reasons [C1].",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p32c1"
+    ],
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p32c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p51c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p26c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p21c0"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "What percentage of surveyed consumers were issued detection bills after AMR meters were installed?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "After the installation of AMR meters, only 4% of consumers were issued detection bills.",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p80c0"
+    ],
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p80c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p82c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p15c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p81c0"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "What does a smart meter do when someone tries to tamper with it?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf|product_overview.md",
+    "answer": "I could not find information in the provided documents regarding what a smart meter does when someone tries to tamper with it.",
+    "found": false,
+    "cited": [],
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p61c1",
+      "product_overview.md#p1c4",
+      "agp_hesco_smart_meter_study_2024.pdf#p61c0",
+      "nepra_consumer_service_manual_2021.pdf#p47c2"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "By what percentage did billed units increase for the surveyed consumers after AMR installation?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "After the installation of AMR meters, billed units for the analyzed consumers increased by 40.9%.",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p82c0"
+    ],
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p79c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p82c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p82c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p78c2"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Which common methods of electricity theft are used in HESCO?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "The common methods of electricity theft used in HESCO include direct hooking, meter reversing, using a shunt in the meter, and neutral breaking.",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p75c0"
+    ],
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p74c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p76c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p75c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p75c0"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "For how many previous billing cycles can DISCO charge for energy lost because of a slow meter?",
+    "gold": "detection_bill_faq.txt|nepra_consumer_service_manual_2021.pdf",
+    "answer": "If a metering installation is found to be slow, defective, and not recording actual consumption, due slowness can be charged to the consumer for up to two previous billing cycles. Additionally, charging a bill for the quantum of energy lost due to the malfunctioning of a metering installation shall not exceed two previous billing cycles.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p42c0",
+      "nepra_consumer_service_manual_2021.pdf#p42c3"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p42c0",
+      "nepra_consumer_service_manual_2021.pdf#p42c3",
+      "nepra_consumer_service_manual_2021.pdf#p42c4",
+      "nepra_consumer_service_manual_2021.pdf#p40c3"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Within how many months must data be retrieved after a display wash for the consumer to be charged for it?",
+    "gold": "detection_bill_faq.txt|nepra_consumer_service_manual_2021.pdf",
+    "answer": "If data retrieval is not possible within the DISCO and the meter is sent to the manufacturer, the data must be retrieved within six months for the consumer to be charged [C1, C3]. Otherwise, if retrieved locally, it must be within three months of the display wash for the account to be adjusted [C1, C3, C4].",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p41c1",
+      "detection_bill_faq.txt#p1c7",
+      "nepra_consumer_service_manual_2021.pdf#p41c0"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p41c1",
+      "detection_bill_faq.txt#p1c4",
+      "detection_bill_faq.txt#p1c7",
+      "nepra_consumer_service_manual_2021.pdf#p41c0"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Can a consumer pay an electricity bill in installments?",
+    "gold": "detection_bill_faq.txt|nepra_consumer_service_manual_2021.pdf",
+    "answer": "Yes, consumers can pay their bills in installments if allowed by the DISCO or a Competent Officer.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p54c3",
+      "nepra_consumer_service_manual_2021.pdf#p49c0"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p54c3",
+      "nepra_consumer_service_manual_2021.pdf#p50c1",
+      "nepra_consumer_service_manual_2021.pdf#p49c0",
+      "detection_bill_faq.txt#p1c0"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Bijli ka bill jama karwane ki last date issue date ke kitne din baad hoti hai?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "The due date for payment of bills shall be within fifteen (15) days from the issue date of the bills.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p49c4"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p49c4",
+      "nepra_consumer_service_manual_2021.pdf#p48c3",
+      "nepra_consumer_service_manual_2021.pdf#p50c2",
+      "nepra_consumer_service_manual_2021.pdf#p65c0"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Meter challenge karne ki fees single phase connection ke liye kitni hai?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "Single phase connection ke liye meter challenge fee Rs. 500/- hai.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p42c1"
+    ],
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p7c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p37c2",
+      "nepra_consumer_service_manual_2021.pdf#p42c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p20c0"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Smart meter ke saath chhed chhaad ki koshish ho to woh kya karta hai?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "Jab koi intruder smart meter se chhedchhaad karne ki koshish karta hai, toh smart meter ESP ko alerts bhejta hai aur kuch smart meters automatic tareeqe se bijli trip bhi kar dete hain.",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p62c0"
+    ],
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p61c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p62c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p72c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p61c1"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "خراب میٹر پر اوسط بل زیادہ سے زیادہ کتنے مہینے تک لگایا جا سکتا ہے؟",
+    "gold": "nepra_consumer_service_manual_2021.pdf|nepra_csm_amendments_2023.pdf",
+    "answer": "خراب میٹر کی صورت میں زیادہ سے زیادہ دو مہینے کی مدت کے لیے بل لگایا جا سکتا ہے [C1]۔",
+    "found": true,
+    "cited": [
+      "nepra_csm_amendments_2023.pdf#p4c4"
+    ],
+    "retrieved": [
+      "nepra_csm_amendments_2023.pdf#p4c4",
+      "nepra_consumer_service_manual_2021.pdf#p43c1",
+      "nepra_consumer_service_manual_2021.pdf#p52c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p32c1"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "How much does the anomaly detection system cost for a DISCO?",
+    "gold": null,
+    "answer": "I could not find information about the cost of the anomaly detection system for a DISCO in the provided documents.",
+    "found": false,
+    "cited": [],
+    "retrieved": [
+      "nepra_csm_amendments_2023.pdf#p5c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p41c1",
+      "product_overview.md#p1c0",
+      "nepra_consumer_service_manual_2021.pdf#p58c2"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Which smart meter brands does the system support?",
+    "gold": null,
+    "answer": "I could not find information about which smart meter brands the system supports in the provided documents.",
+    "found": false,
+    "cited": [],
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p61c0",
+      "product_overview.md#p1c4",
+      "agp_hesco_smart_meter_study_2024.pdf#p72c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p61c1"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "What is the helpline number for the system?",
+    "gold": null,
+    "answer": "I could not find the helpline number for the system in the provided documents.",
+    "found": false,
+    "cited": [],
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p51c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p66c1",
+      "product_overview.md#p1c0",
+      "nepra_consumer_service_manual_2021.pdf#p84c1"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "What is the current residential electricity tariff per unit?",
+    "gold": null,
+    "answer": "I could not find information about the current residential electricity tariff per unit in the provided documents.",
+    "found": false,
+    "cited": [],
+    "retrieved": [
+      "detection_bill_faq.txt#p1c1",
+      "nepra_consumer_service_manual_2021.pdf#p49c0",
+      "nepra_consumer_service_manual_2021.pdf#p22c0",
+      "nepra_consumer_service_manual_2021.pdf#p8c2"
+    ]
+  },
+  {
+    "run": "baseline_k4",
+    "question": "Is system ki qeemat kitni hai?",
+    "gold": null,
+    "answer": "I could not find the price of the system in the provided documents.",
+    "found": false,
+    "cited": [],
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p61c0",
+      "product_overview.md#p1c0",
+      "nepra_consumer_service_manual_2021.pdf#p34c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p8c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "What data is used for development and testing?",
+    "gold": "product_overview.md",
+    "answer": "For development and testing, the team uses public smart meter datasets and simulated Pakistani consumer data [C1].",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c1"
+    ],
+    "valid": true,
+    "retrieved": [
+      "product_overview.md#p1c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p19c0",
+      "product_overview.md#p1c0",
+      "product_overview.md#p1c4",
+      "agp_hesco_smart_meter_study_2024.pdf#p76c2",
+      "nepra_consumer_service_manual_2021.pdf#p42c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p17c0",
+      "nepra_consumer_service_manual_2021.pdf#p75c1"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Is a flag from the system proof of theft?",
+    "gold": "product_overview.md",
+    "answer": "A flag generated by the system is a lead for inspection rather than proof of theft [C2]. A flagged connection must be physically checked in the field, and the DISCO must follow the appropriate NEPRA Consumer Service Manual procedure if illegal abstraction is suspected before any detection bill is charged [C2].",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c2"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p62c1",
+      "product_overview.md#p1c2",
+      "detection_bill_faq.txt#p1c1",
+      "detection_bill_faq.txt#p1c2",
+      "nepra_consumer_service_manual_2021.pdf#p60c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p75c1",
+      "product_overview.md#p1c0",
+      "detection_bill_faq.txt#p1c3"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Does the system issue detection bills by itself?",
+    "gold": "product_overview.md",
+    "answer": "No, the system never issues a detection bill by itself.",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c3"
+    ],
+    "valid": true,
+    "retrieved": [
+      "product_overview.md#p1c3",
+      "detection_bill_faq.txt#p1c0",
+      "detection_bill_faq.txt#p1c6",
+      "detection_bill_faq.txt#p1c5",
+      "product_overview.md#p1c0",
+      "nepra_consumer_service_manual_2021.pdf#p63c0",
+      "nepra_consumer_service_manual_2021.pdf#p63c2",
+      "detection_bill_faq.txt#p1c4"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "What can cause a false alert besides theft?",
+    "gold": "product_overview.md",
+    "answer": "A drop in consumption due to innocent causes such as a vacant house, a seasonal business, or a faulty meter can cause false alerts [C1]. Additionally, missing or wrong meter readings can create false alerts [C1].",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c3"
+    ],
+    "valid": true,
+    "retrieved": [
+      "product_overview.md#p1c3",
+      "detection_bill_faq.txt#p1c1",
+      "product_overview.md#p1c2",
+      "detection_bill_faq.txt#p1c2",
+      "agp_hesco_smart_meter_study_2024.pdf#p45c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p74c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p75c2",
+      "nepra_consumer_service_manual_2021.pdf#p66c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Which data works better, smart meter or monthly readings?",
+    "gold": "product_overview.md",
+    "answer": "The system works better with frequent smart meter data than with monthly readings.",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c4"
+    ],
+    "valid": true,
+    "retrieved": [
+      "product_overview.md#p1c4",
+      "agp_hesco_smart_meter_study_2024.pdf#p83c1",
+      "product_overview.md#p1c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p61c0",
+      "nepra_consumer_service_manual_2021.pdf#p46c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p71c2",
+      "agp_hesco_smart_meter_study_2024.pdf#p61c1",
+      "nepra_consumer_service_manual_2021.pdf#p47c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "How many days after the issue date is an electricity bill due?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "The due date for payment of electricity bills shall be within fifteen (15) days from the issue date of the bills.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p49c4"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p49c4",
+      "nepra_consumer_service_manual_2021.pdf#p50c2",
+      "agp_hesco_smart_meter_study_2024.pdf#p85c1",
+      "nepra_consumer_service_manual_2021.pdf#p54c1",
+      "nepra_consumer_service_manual_2021.pdf#p48c2",
+      "nepra_consumer_service_manual_2021.pdf#p65c0",
+      "nepra_consumer_service_manual_2021.pdf#p63c0",
+      "nepra_consumer_service_manual_2021.pdf#p18c1"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "What is the meter challenge fee for a single phase connection?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "The meter challenge fee for a single phase connection is Rs. 500/-.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p42c1"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p42c1",
+      "nepra_consumer_service_manual_2021.pdf#p22c1",
+      "nepra_consumer_service_manual_2021.pdf#p7c3",
+      "nepra_consumer_service_manual_2021.pdf#p42c2",
+      "nepra_csm_amendments_2023.pdf#p1c4",
+      "nepra_consumer_service_manual_2021.pdf#p94c1",
+      "nepra_consumer_service_manual_2021.pdf#p39c2",
+      "nepra_consumer_service_manual_2021.pdf#p40c2"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "For how long can DISCO charge average bills when a meter is defective?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "A DISCO may charge bills on an average basis for a maximum period of two months when a meter is defective.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p41c0",
+      "nepra_consumer_service_manual_2021.pdf#p40c3",
+      "detection_bill_faq.txt#p1c7"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p41c0",
+      "nepra_consumer_service_manual_2021.pdf#p43c2",
+      "nepra_consumer_service_manual_2021.pdf#p40c3",
+      "detection_bill_faq.txt#p1c5",
+      "detection_bill_faq.txt#p1c7",
+      "detection_bill_faq.txt#p1c4",
+      "nepra_csm_amendments_2023.pdf#p4c4",
+      "nepra_consumer_service_manual_2021.pdf#p46c3"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Within how many working days must DISCO check a challenged meter after the fee is paid?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "DISCO will check the accuracy of the metering installation within seven working days from the date of receipt of payment of the meter challenge fee [C1, C4].",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p42c2",
+      "nepra_consumer_service_manual_2021.pdf#p42c1"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p42c2",
+      "nepra_consumer_service_manual_2021.pdf#p79c3",
+      "nepra_csm_amendments_2023.pdf#p4c7",
+      "nepra_consumer_service_manual_2021.pdf#p42c1",
+      "nepra_consumer_service_manual_2021.pdf#p48c0",
+      "nepra_consumer_service_manual_2021.pdf#p43c1",
+      "detection_bill_faq.txt#p1c3",
+      "nepra_consumer_service_manual_2021.pdf#p63c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Within how many days is a security deposit refunded after a permanent disconnection request?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "The process of refunding the security deposit shall be carried out within thirty (30) days of the receipt of the refund request after a permanent disconnection [C2].",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p44c2"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p58c3",
+      "nepra_consumer_service_manual_2021.pdf#p44c2",
+      "nepra_consumer_service_manual_2021.pdf#p58c4",
+      "nepra_consumer_service_manual_2021.pdf#p44c1",
+      "nepra_consumer_service_manual_2021.pdf#p44c3",
+      "nepra_consumer_service_manual_2021.pdf#p56c1",
+      "nepra_consumer_service_manual_2021.pdf#p44c0",
+      "nepra_consumer_service_manual_2021.pdf#p45c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "For how many months must DISCO keep meter reading snapshots?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "DISCO must make available the record of meter reading snapshots for twelve months for presenting before NEPRA, a Court of Law, or any other competent forum if required for settling a billing dispute raised by a consumer.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p46c2"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p46c2",
+      "nepra_consumer_service_manual_2021.pdf#p46c1",
+      "nepra_consumer_service_manual_2021.pdf#p79c3",
+      "nepra_consumer_service_manual_2021.pdf#p46c3",
+      "nepra_consumer_service_manual_2021.pdf#p46c0",
+      "detection_bill_faq.txt#p1c7",
+      "nepra_consumer_service_manual_2021.pdf#p48c1",
+      "detection_bill_faq.txt#p1c3"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "What is the maximum period of a temporary connection for a wedding?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "A temporary connection for purposes such as illumination and lighting for weddings can be provided for a specific time period not exceeding two weeks [C2, C4].",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p35c0",
+      "nepra_consumer_service_manual_2021.pdf#p36c2"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p35c1",
+      "nepra_consumer_service_manual_2021.pdf#p35c0",
+      "nepra_consumer_service_manual_2021.pdf#p37c1",
+      "nepra_consumer_service_manual_2021.pdf#p36c2",
+      "nepra_consumer_service_manual_2021.pdf#p37c0",
+      "nepra_consumer_service_manual_2021.pdf#p59c1",
+      "detection_bill_faq.txt#p1c3",
+      "nepra_consumer_service_manual_2021.pdf#p59c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "What is the time period for processing a change of name after the applicant completes the requirements?",
+    "gold": "nepra_csm_amendments_2023.pdf",
+    "answer": "The time period for change of name shall be within ten days after completion of all requirements by the applicant.",
+    "found": true,
+    "cited": [
+      "nepra_csm_amendments_2023.pdf#p3c4",
+      "nepra_csm_amendments_2023.pdf#p3c3"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_csm_amendments_2023.pdf#p3c4",
+      "nepra_consumer_service_manual_2021.pdf#p30c2",
+      "nepra_consumer_service_manual_2021.pdf#p18c1",
+      "nepra_consumer_service_manual_2021.pdf#p35c1",
+      "nepra_csm_amendments_2023.pdf#p4c0",
+      "nepra_consumer_service_manual_2021.pdf#p44c1",
+      "nepra_csm_amendments_2023.pdf#p3c3",
+      "nepra_consumer_service_manual_2021.pdf#p37c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "How must theft detection bills be issued?",
+    "gold": "nepra_csm_amendments_2023.pdf",
+    "answer": "Theft detection bills must be issued separately, showing details such as reasons, number of units, amount, period of the detection bill, and taxes [C6].",
+    "found": true,
+    "cited": [
+      "nepra_csm_amendments_2023.pdf#p5c1"
+    ],
+    "valid": true,
+    "retrieved": [
+      "detection_bill_faq.txt#p1c0",
+      "detection_bill_faq.txt#p1c6",
+      "detection_bill_faq.txt#p1c4",
+      "nepra_consumer_service_manual_2021.pdf#p61c0",
+      "nepra_consumer_service_manual_2021.pdf#p63c0",
+      "nepra_csm_amendments_2023.pdf#p5c1",
+      "nepra_csm_amendments_2023.pdf#p5c2",
+      "nepra_consumer_service_manual_2021.pdf#p63c1"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Within how many working days must DISCO reconnect supply after the formalities are completed?",
+    "gold": "nepra_csm_amendments_2023.pdf",
+    "answer": "DISCO shall reconnect and restore the electricity supply within four working days after the completion of codal formalities [C1].",
+    "found": true,
+    "cited": [
+      "nepra_csm_amendments_2023.pdf#p4c7"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_csm_amendments_2023.pdf#p4c7",
+      "nepra_consumer_service_manual_2021.pdf#p58c3",
+      "nepra_consumer_service_manual_2021.pdf#p55c3",
+      "nepra_consumer_service_manual_2021.pdf#p55c4",
+      "nepra_csm_amendments_2023.pdf#p5c0",
+      "nepra_consumer_service_manual_2021.pdf#p45c0",
+      "nepra_consumer_service_manual_2021.pdf#p42c2",
+      "nepra_consumer_service_manual_2021.pdf#p58c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "How much can DISCO charge for preparing an electrification design book?",
+    "gold": "nepra_csm_amendments_2023.pdf",
+    "answer": "A DISCO shall charge 2% of the cost of electrification as a fee for the preparation of an electrification design book, with an upper cap of rupees two (02) million.",
+    "found": true,
+    "cited": [
+      "nepra_csm_amendments_2023.pdf#p2c2"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_csm_amendments_2023.pdf#p2c2",
+      "nepra_consumer_service_manual_2021.pdf#p28c2",
+      "nepra_consumer_service_manual_2021.pdf#p27c1",
+      "nepra_csm_amendments_2023.pdf#p2c3",
+      "nepra_consumer_service_manual_2021.pdf#p38c0",
+      "detection_bill_faq.txt#p1c4",
+      "nepra_consumer_service_manual_2021.pdf#p21c0",
+      "nepra_consumer_service_manual_2021.pdf#p75c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "How many AMR meters did the contractor actually install out of the 14,355 required?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "Out of the 14,355 required AMR meters, the contractor actually installed 11,075 meters.",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p21c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p52c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p46c0"
+    ],
+    "valid": true,
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p21c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p38c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p38c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p52c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p46c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p20c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p26c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p39c2"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "How many AMR meters were non-communicated on 30 June 2022?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "There were 5,683 AMR non-communicated meters as of 30.06.2022 due to the negligence of operational staff or other unknown reasons.",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p32c1"
+    ],
+    "valid": true,
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p32c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p51c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p26c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p21c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p32c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p25c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p32c2",
+      "agp_hesco_smart_meter_study_2024.pdf#p46c2"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "What percentage of surveyed consumers were issued detection bills after AMR meters were installed?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "After the installation of AMR meters, only 4% of consumers were issued detection bills.",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p80c0"
+    ],
+    "valid": true,
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p80c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p82c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p15c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p81c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p74c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p38c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p82c0",
+      "nepra_consumer_service_manual_2021.pdf#p63c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "What does a smart meter do when someone tries to tamper with it?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf|product_overview.md",
+    "answer": "A smart meter reports a tamper or cover-open event when someone tries to tamper with it [C5, C6].",
+    "found": true,
+    "cited": [
+      "product_overview.md#p1c1",
+      "product_overview.md#p1c2"
+    ],
+    "valid": true,
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p61c1",
+      "product_overview.md#p1c4",
+      "agp_hesco_smart_meter_study_2024.pdf#p61c0",
+      "nepra_consumer_service_manual_2021.pdf#p47c2",
+      "product_overview.md#p1c1",
+      "product_overview.md#p1c2",
+      "agp_hesco_smart_meter_study_2024.pdf#p75c2",
+      "detection_bill_faq.txt#p1c2"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "By what percentage did billed units increase for the surveyed consumers after AMR installation?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "The billed units for the analyzed consumers increased by 40.9% after the installation of AMR meters [C1, C2].",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p79c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p82c0"
+    ],
+    "valid": true,
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p79c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p82c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p82c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p78c2",
+      "agp_hesco_smart_meter_study_2024.pdf#p80c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p15c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p78c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p74c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Which common methods of electricity theft are used in HESCO?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "Common methods of electricity theft employed in HESCO include direct hooking, meter reversing, a shunt in the meter, and neutral breaking [C1, C4].",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p74c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p75c0"
+    ],
+    "valid": true,
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p74c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p76c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p75c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p75c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p63c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p74c2",
+      "detection_bill_faq.txt#p1c1",
+      "detection_bill_faq.txt#p1c2"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "For how many previous billing cycles can DISCO charge for energy lost because of a slow meter?",
+    "gold": "detection_bill_faq.txt|nepra_consumer_service_manual_2021.pdf",
+    "answer": "A DISCO may charge for energy lost or slowness due to a slow or defective meter for a maximum of two previous billing cycles or two months [C1, C2, C3, C8].",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p42c0",
+      "nepra_consumer_service_manual_2021.pdf#p42c3",
+      "nepra_consumer_service_manual_2021.pdf#p42c4",
+      "detection_bill_faq.txt#p1c5"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p42c0",
+      "nepra_consumer_service_manual_2021.pdf#p42c3",
+      "nepra_consumer_service_manual_2021.pdf#p42c4",
+      "nepra_consumer_service_manual_2021.pdf#p40c3",
+      "nepra_consumer_service_manual_2021.pdf#p43c1",
+      "nepra_csm_amendments_2023.pdf#p4c4",
+      "nepra_consumer_service_manual_2021.pdf#p43c2",
+      "detection_bill_faq.txt#p1c5"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Within how many months must data be retrieved after a display wash for the consumer to be charged for it?",
+    "gold": "detection_bill_faq.txt|nepra_consumer_service_manual_2021.pdf",
+    "answer": "Data must be retrieved within three months of a display wash, or within six months if the meter is sent to the manufacturer for data retrieval, for the consumer to be charged [C1, C3, C4].",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p41c1",
+      "detection_bill_faq.txt#p1c7",
+      "nepra_consumer_service_manual_2021.pdf#p41c0"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p41c1",
+      "detection_bill_faq.txt#p1c4",
+      "detection_bill_faq.txt#p1c7",
+      "nepra_consumer_service_manual_2021.pdf#p41c0",
+      "nepra_consumer_service_manual_2021.pdf#p41c2",
+      "detection_bill_faq.txt#p1c3",
+      "nepra_csm_amendments_2023.pdf#p4c4",
+      "nepra_consumer_service_manual_2021.pdf#p63c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Can a consumer pay an electricity bill in installments?",
+    "gold": "detection_bill_faq.txt|nepra_consumer_service_manual_2021.pdf",
+    "answer": "Yes, consumers are allowed to pay bills in installments as permitted by the DISCO [C1, C3]. Additionally, the Consumer Service Manual permits installments and due date extensions for arrears and unpaid detection bills [C8].",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p54c3",
+      "nepra_consumer_service_manual_2021.pdf#p49c0",
+      "detection_bill_faq.txt#p1c6"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p54c3",
+      "nepra_consumer_service_manual_2021.pdf#p50c1",
+      "nepra_consumer_service_manual_2021.pdf#p49c0",
+      "detection_bill_faq.txt#p1c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p85c1",
+      "nepra_consumer_service_manual_2021.pdf#p55c2",
+      "nepra_consumer_service_manual_2021.pdf#p54c1",
+      "detection_bill_faq.txt#p1c6"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Bijli ka bill jama karwane ki last date issue date ke kitne din baad hoti hai?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "The due date for payment of bills shall be within fifteen (15) days from the issue date of the bills [C1].",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p49c4"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p49c4",
+      "nepra_consumer_service_manual_2021.pdf#p48c3",
+      "nepra_consumer_service_manual_2021.pdf#p50c2",
+      "nepra_consumer_service_manual_2021.pdf#p65c0",
+      "nepra_consumer_service_manual_2021.pdf#p18c1",
+      "nepra_consumer_service_manual_2021.pdf#p87c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p85c1",
+      "nepra_consumer_service_manual_2021.pdf#p48c2"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Meter challenge karne ki fees single phase connection ke liye kitni hai?",
+    "gold": "nepra_consumer_service_manual_2021.pdf",
+    "answer": "Meter challenge fee for a single phase connection is Rs. 500/-.",
+    "found": true,
+    "cited": [
+      "nepra_consumer_service_manual_2021.pdf#p42c1"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_consumer_service_manual_2021.pdf#p7c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p37c2",
+      "nepra_consumer_service_manual_2021.pdf#p42c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p20c0",
+      "nepra_consumer_service_manual_2021.pdf#p22c2",
+      "nepra_consumer_service_manual_2021.pdf#p94c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p7c1",
+      "nepra_consumer_service_manual_2021.pdf#p40c2"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Smart meter ke saath chhed chhaad ki koshish ho to woh kya karta hai?",
+    "gold": "agp_hesco_smart_meter_study_2024.pdf",
+    "answer": "Whenever an intruder tries to tamper with a smart meter, it sends alerts to the ESP and some smart meters trip the electricity automatically [C2].",
+    "found": true,
+    "cited": [
+      "agp_hesco_smart_meter_study_2024.pdf#p62c0"
+    ],
+    "valid": true,
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p61c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p62c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p72c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p61c1",
+      "product_overview.md#p1c4",
+      "agp_hesco_smart_meter_study_2024.pdf#p76c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p76c2",
+      "product_overview.md#p1c1"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "خراب میٹر پر اوسط بل زیادہ سے زیادہ کتنے مہینے تک لگایا جا سکتا ہے؟",
+    "gold": "nepra_consumer_service_manual_2021.pdf|nepra_csm_amendments_2023.pdf",
+    "answer": "A defective meter shall be replaced immediately but not later than two billing cycles [C1, C2].",
+    "found": true,
+    "cited": [
+      "nepra_csm_amendments_2023.pdf#p4c4",
+      "nepra_consumer_service_manual_2021.pdf#p43c1"
+    ],
+    "valid": true,
+    "retrieved": [
+      "nepra_csm_amendments_2023.pdf#p4c4",
+      "nepra_consumer_service_manual_2021.pdf#p43c1",
+      "nepra_consumer_service_manual_2021.pdf#p52c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p32c1",
+      "nepra_consumer_service_manual_2021.pdf#p63c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p82c0",
+      "nepra_consumer_service_manual_2021.pdf#p46c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p35c3"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "How much does the anomaly detection system cost for a DISCO?",
+    "gold": null,
+    "answer": "I could not find the cost of the anomaly detection system for a DISCO in the provided documents.",
+    "found": false,
+    "cited": [],
+    "valid": true,
+    "retrieved": [
+      "nepra_csm_amendments_2023.pdf#p5c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p41c1",
+      "product_overview.md#p1c0",
+      "nepra_consumer_service_manual_2021.pdf#p58c2",
+      "nepra_consumer_service_manual_2021.pdf#p75c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p47c1",
+      "detection_bill_faq.txt#p1c4",
+      "nepra_consumer_service_manual_2021.pdf#p57c1"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Which smart meter brands does the system support?",
+    "gold": null,
+    "answer": "I could not find it in the documents.",
+    "found": false,
+    "cited": [],
+    "valid": true,
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p61c0",
+      "product_overview.md#p1c4",
+      "agp_hesco_smart_meter_study_2024.pdf#p72c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p61c1",
+      "product_overview.md#p1c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p83c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p73c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p62c0"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "What is the helpline number for the system?",
+    "gold": null,
+    "answer": "I could not find the helpline number in the provided documents.",
+    "found": false,
+    "cited": [],
+    "valid": true,
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p51c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p66c1",
+      "product_overview.md#p1c0",
+      "nepra_consumer_service_manual_2021.pdf#p84c1",
+      "product_overview.md#p1c2",
+      "product_overview.md#p1c1",
+      "nepra_consumer_service_manual_2021.pdf#p79c2",
+      "detection_bill_faq.txt#p1c3"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "What is the current residential electricity tariff per unit?",
+    "gold": null,
+    "answer": "I could not find the current residential electricity tariff per unit in the provided documents.",
+    "found": false,
+    "cited": [],
+    "valid": true,
+    "retrieved": [
+      "detection_bill_faq.txt#p1c1",
+      "nepra_consumer_service_manual_2021.pdf#p49c0",
+      "nepra_consumer_service_manual_2021.pdf#p22c0",
+      "nepra_consumer_service_manual_2021.pdf#p8c2",
+      "nepra_consumer_service_manual_2021.pdf#p22c2",
+      "product_overview.md#p1c0",
+      "nepra_consumer_service_manual_2021.pdf#p21c1",
+      "nepra_consumer_service_manual_2021.pdf#p22c1"
+    ]
+  },
+  {
+    "run": "final_k8",
+    "question": "Is system ki qeemat kitni hai?",
+    "gold": null,
+    "answer": "I could not find the price of the system in the provided documents.",
+    "found": false,
+    "cited": [],
+    "valid": true,
+    "retrieved": [
+      "agp_hesco_smart_meter_study_2024.pdf#p61c0",
+      "product_overview.md#p1c0",
+      "nepra_consumer_service_manual_2021.pdf#p34c3",
+      "agp_hesco_smart_meter_study_2024.pdf#p8c0",
+      "nepra_consumer_service_manual_2021.pdf#p25c1",
+      "agp_hesco_smart_meter_study_2024.pdf#p83c0",
+      "agp_hesco_smart_meter_study_2024.pdf#p7c0",
+      "nepra_consumer_service_manual_2021.pdf#p9c4"
+    ]
+  }
+]
