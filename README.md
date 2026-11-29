@@ -403,3 +403,11 @@ Each member answers individually.
 5. **Wrong answer but the gold passage was ranked first:** fix **generation** (the prompt, the model or the answer check), because retrieval already did its job.
 6. **Why permissions belong in the search filter, not in the prompt.** An instruction in the prompt can be ignored or bypassed by a cleverly worded question, and the model has already seen the restricted text. A metadata filter in the search (for example the ChromaDB `where` clause we used in Task 3.5) keeps restricted passages out of the context entirely, so they cannot be leaked.
 
+## Luqman Khan
+
+1. **Why RAG is better than putting all documents in the prompt.** There are three reasons. Cost: a 216-page prompt is on the order of 100,000 tokens (a rough estimate) for every question, while eight retrieved passages are about 1,400 tokens. Quality: a long prompt hides the relevant clause among irrelevant text. Maintenance: with RAG we can add, remove or correct a document by re-indexing it, and each answer can cite its source page.
+2. **Memory for 50,000 chunks with 384 dimensions in float32:** 50,000 × 384 = 19,200,000 numbers, and 19,200,000 × 4 bytes = 76,800,000 bytes, about **76.8 MB**. That is small enough for one machine, and our 694-chunk index is only 1.07 MB.
+3. **BM25 IDF for a term in 1 of 1,000 chunks:** IDF = ln((N − n + 0.5) / (n + 0.5) + 1), so IDF = ln(999.5 / 1.5 + 1) = ln(667.33) ≈ **6.50**.
+4. **Ranks 2, 1, not retrieved, 4, 1:** within the top 3 are the ranks 2, 1 and 1, so recall@3 = 3/5 = **0.60**. The reciprocal ranks are 1/2, 1, 0, 1/4 and 1, which add up to 2.75, so MRR = 2.75 / 5 = **0.55**.
+5. **Wrong answer, but the gold passage was ranked first:** this is a **generation** problem. Retrieval already did its job, because the right passage was at the top of the context, so changing k, the chunk size or the search method would not help. The fix has to be on the model side: a stricter prompt, a better model, or a check that compares the answer with the cited passage. We saw this in our own run: the strict-refusal prompt turned one correct answer into a miss ("Is a flag from the system proof of theft?") while the retrieved passages were the same.
+
