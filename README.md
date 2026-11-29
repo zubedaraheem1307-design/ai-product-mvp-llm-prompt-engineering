@@ -1,3 +1,6 @@
+**Contents:** [Week 9: LLMs and Prompt Engineering](#week-9-llms-and-prompt-engineering) | [Week 10: Retrieval-Augmented Generation](#week-10-retrieval-augmented-generation)
+
+
 ## Week 9: LLMs and Prompt Engineering
 
 **Product:** AI-Based Electricity Theft and Anomaly Detection System for DISCOs (distribution companies) in Pakistan.
