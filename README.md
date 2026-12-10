@@ -503,7 +503,7 @@ Could you find the answer, and did you trust it? Did the source and page help?
 Was the confirmation step clear, and would you want it before an inspection is created?
 What is one task you would want the assistant to do that it cannot do now?
 🧠 Check Your Understanding (each member answers individually)
-👩‍🔬 ## Fatima Akhtar
+ ## Fatima Akhtar 👨‍💻
 
 1. Workflow instead of an agent Build a workflow when the path is fixed and known before the request arrives, for example "search the documents, then answer with the source". A fixed pipeline is easier to test, cheaper, and behaves the same every time. An agent is worth its extra cost and risk only when the model must decide which tool to call next, or how many times, based on what earlier tools returned.
 
@@ -517,7 +517,7 @@ What is one task you would want the assistant to do that it cannot do now?
 
 6. Why return {"error": ..., "valid": [...]} The error returns to the model as a normal observation that says what was wrong and what is allowed, so the next call can be corrected in one step (our get_fee("gym") test). A raised exception gives the model a generic failure with no hint, which leads to guessing, repeated calls and wasted budget.
 
-👩‍💻 ## Zubeda Raheem
+ ## Zubeda Raheem 👨‍💻
 
 1. Workflow instead of an agent When the steps are known in advance and identical every time (for example retrieve, then answer). A workflow is cheaper, faster, easier to test and more predictable; use an agent only when the number or order of steps depends on what the tools return.
 
@@ -531,7 +531,7 @@ What is one task you would want the assistant to do that it cannot do now?
 
 6. Why return {"error": ..., "valid": [...]} The error comes back as a normal observation, so the model can fix its next call using the valid options and the loop continues. A raised exception gives a generic failure with no hints and can waste steps or break the loop.
 
-👨‍💻 ## Luqman Khan
+ ## Luqman Khan 👨‍💻
 
 1. Workflow instead of an agent If I can draw the whole flowchart before the user asks anything, it should be a workflow. Workflows are deterministic, so they are cheaper to run, simpler to debug and safer, because the model cannot take an unplanned path. In our product, "anomaly score → explain the result" could be a workflow. An agent is needed only when the next step depends on what a tool just returned, such as deciding whether to search again or which document to check.
 
