@@ -524,15 +524,25 @@ ReAct-style loop (model → tool calls → observations → model) with `max_ste
 
 ## 🧠 Check Your Understanding (each member answers individually)
 
-<details>
-<summary><b>Fatima Akhtar</b></summary>
+## 👩‍🔬 Fatima Akhtar 
 
-1. **Workflow instead of an agent:** when the path is fixed and known before the request arrives (e.g. search, then answer with the source). A workflow is easier to test, cheaper and behaves the same every time; an agent is worth it only when the model must decide which tool to call next, or how many times, based on earlier results.
-2. **92% per step, 4 steps:** 0.92⁴ = **0.716 (≈ 72%)**.
-3. **8 apps, 15 tools:** without MCP **8 × 15 = 120**; with MCP **8 + 15 = 23**.
-4. **Prompt rule vs gate:** the model reads retrieved text and the system prompt as the same kind of input, so an injected instruction can outweigh a prompt rule on some runs. The gate is an `if` in host code: when `confirm()` returns False the call never reaches the server.
-5. **80% success, 5 runs in a row:** 0.8⁵ = **0.328 (≈ 33%)**, assuming independent runs.
-6. **Structured errors:** the error returns as a normal observation saying what was wrong and what is allowed, so the next call is fixed in one step; an exception gives no hint and wastes budget.
-</details>
+*1. Workflow instead of an agent*
+Build a workflow when the path is fixed and known before the request arrives, for example "search the documents, then answer with the source". A fixed pipeline is easier to test, cheaper, and behaves the same every time. An agent is worth its extra cost and risk only when the model must decide which tool to call next, or how many times, based on what earlier tools returned.
+
+*2. 92% per step, 4 steps*
+P = 0.92⁴ = *0.716 (about 72%)*. So more than one in four 4-step tasks fails, even though each step looks reliable.
+
+*3. 8 apps and 15 tools*
+Without MCP, every application needs its own connector to every tool: *8 × 15 = 120. With MCP, each application implements the client once and each tool implements the server once: **8 + 15 = 23*.
+
+*4. Prompt rule vs code-level gate*
+The prompt rule is advice the model usually follows. But the model reads retrieved text and the system prompt as the same kind of input, so an injected instruction can outweigh the rule on some runs. The gate is an if statement in our host code: when confirm() returns False, the call never reaches the server, whatever the model wrote.
+
+*5. 80% success, 5 runs in a row*
+P = 0.8⁵ = *0.328 (about 33%)*, assuming independent runs. This is why we report the tasks that pass all 3 runs, not just the average.
+
+*6. Why return {"error": ..., "valid": [...]}*
+The error returns to the model as a normal observation that says what was wrong and what is allowed, so the next call can be corrected in one step (our get_fee("gym") test). A raised exception gives the model a generic failure with no hint, which leads to guessing, repeated calls and wasted budget
+
 
 > **Responsible agents:** we never give the agent tools that send messages, spend money or change records without a confirmation step, and we never connect third-party MCP servers we have not read.
