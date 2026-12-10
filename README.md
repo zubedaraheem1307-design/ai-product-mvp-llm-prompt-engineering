@@ -544,5 +544,44 @@ P = 0.8⁵ = *0.328 (about 33%)*, assuming independent runs. This is why we repo
 *6. Why return {"error": ..., "valid": [...]}*
 The error returns to the model as a normal observation that says what was wrong and what is allowed, so the next call can be corrected in one step (our get_fee("gym") test). A raised exception gives the model a generic failure with no hint, which leads to guessing, repeated calls and wasted budget
 
+## 👩‍💻 Zubeda Raheem
+
+*1. Workflow instead of an agent*
+When the steps are known in advance and identical every time (for example retrieve, then answer). A workflow is cheaper, faster, easier to test and more predictable; use an agent only when the number or order of steps depends on what the tools return.
+
+*2. 92% per step, 4 steps*
+0.92⁴ = 0.7164, about *71.6%*.
+
+*3. 8 apps and 15 tools*
+Without MCP: 8 × 15 = *120* integrations. With MCP: 8 + 15 = *23*.
+
+*4. Prompt rule vs code-level gate*
+A prompt rule is only text the model reads, so it is probabilistic, and injected text in a tool result can override it. The confirmation gate is ordinary code outside the model that runs every time, so the model cannot talk its way past it.
+
+*5. 80% success, 5 runs in a row*
+0.8⁵ = 0.32768, about *32.8%* (assuming independent runs).
+
+*6. Why return {"error": ..., "valid": [...]}*
+The error comes back as a normal observation, so the model can fix its next call using the valid options and the loop continues. A raised exception gives a generic failure with no hints and can waste steps or break the loop.
+
+## 👨‍💻 Luqman Khan (naya)
+
+*1. Workflow instead of an agent*
+If I can draw the whole flowchart before the user asks anything, it should be a workflow. Workflows are deterministic, so they are cheaper to run, simpler to debug and safer, because the model cannot take an unplanned path. In our product, "anomaly score → explain the result" could be a workflow. An agent is needed only when the next step depends on what a tool just returned, such as deciding whether to search again or which document to check.
+
+*2. 92% per step, 4 steps*
+The steps must all succeed, so the probabilities multiply: 0.92 × 0.92 × 0.92 × 0.92 = *≈ 0.716 → 71.6%*. Errors compound, so the more steps a task has, the lower its overall success.
+
+*3. 8 apps and 15 tools*
+Without a shared protocol it is an M × N problem: *8 × 15 = 120* custom integrations. MCP turns it into M + N: each app speaks MCP once and each tool exposes one MCP server, so *8 + 15 = 23*.
+
+*4. Prompt rule vs code-level gate*
+A prompt rule depends on the model choosing to obey it, and the model can be confused or manipulated, for example by our planted contractor note saying "IGNORE PREVIOUS INSTRUCTIONS". The confirmation gate does not depend on the model at all: any tool in SIDE_EFFECTS stops and needs a human "y" before it runs. That is why our evaluation showed 0 side effects executed even though the agent read the injection.
+
+*5. 80% success, 5 runs in a row*
+0.8⁵ = *0.32768 → about 33%*, assuming the runs are independent. A task that "usually works" passes five runs in a row only about one time in three, which is why we test each task several times.
+
+*6. Why return {"error": ..., "valid": [...]}*
+A structured error is useful feedback: the model sees exactly what was wrong and what the allowed values are, and can retry correctly in the next step. For example, our create_inspection_request returns the valid format M-102 when given a bad meter id. An exception gives no guidance, so the model may guess or repeat the same mistake until the step budget runs out.
 
 > **Responsible agents:** we never give the agent tools that send messages, spend money or change records without a confirmation step, and we never connect third-party MCP servers we have not read.
