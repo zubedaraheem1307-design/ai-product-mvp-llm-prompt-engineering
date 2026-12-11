@@ -1,4 +1,4 @@
-**Contents:** [Week 9: LLMs and Prompt Engineering](#week-9-llms-and-prompt-engineering) | [Week 10: Retrieval-Augmented Generation](#week-10-retrieval-augmented-generation) |  [Week 11: Agents and MCP](#week-11-ai-agents-and-the-model-context-protocol).
+**Contents:** [Week 9: LLMs and Prompt Engineering](#week-9-llms-and-prompt-engineering) | [Week 10: Retrieval-Augmented Generation](#week-10-retrieval-augmented-generation) | [Week 11: Agents and MCP](#week-11-agents-and-mcp).
 
 
 ## Week 9: LLMs and Prompt Engineering
