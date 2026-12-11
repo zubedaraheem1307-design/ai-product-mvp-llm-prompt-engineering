@@ -461,6 +461,7 @@ An AI assistant for DISCO monitoring teams. It answers questions about NEPRA rul
 
 ---
 
+<a id="week-11-agents"></a>
 ## 🤖 Week 11: Agents and MCP
 
 - **MCP server:** 3 tools, 1 resource, 1 prompt; protocol 2026-07-28
