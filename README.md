@@ -548,19 +548,14 @@ The error returns to the model as a normal observation that says what was wrong 
 
 **1. Workflow instead of an agent**
 When the steps are known in advance and identical every time (for example retrieve, then answer). A workflow is cheaper, faster, easier to test and more predictable; use an agent only when the number or order of steps depends on what the tools return.
-
 **2. 92% per step, 4 steps**
 0.92⁴ = 0.7164, about **71.6%**.
-
 **3. 8 apps and 15 tools**
 Without MCP: 8 × 15 = **120** integrations. With MCP: 8 + 15 = **23**.
-
 **4. Prompt rule vs code-level gate**
 A prompt rule is only text the model reads, so it is probabilistic, and injected text in a tool result can override it. The confirmation gate is ordinary code outside the model that runs every time, so the model cannot talk its way past it.
-
 **5. 80% success, 5 runs in a row**
 0.8⁵ = 0.32768, about **32.8%** (assuming independent runs).
-
 **6. Why return `{"error": ..., "valid": [...]}`**
 The error comes back as a normal observation, so the model can fix its next call using the valid options and the loop continues. A raised exception gives a generic failure with no hints and can waste steps or break the loop.
 
