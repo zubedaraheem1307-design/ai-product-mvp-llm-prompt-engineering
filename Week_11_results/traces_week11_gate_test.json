@@ -1,0 +1,36 @@
+{
+  "approved": {
+    "answer": "Inspection for meter M-102 has been successfully scheduled for 2026-12-20 due to readings dropping 70 percent (Tool used: `create_inspection_request`).",
+    "trace": [
+      {
+        "step": 1,
+        "tool": "create_inspection_request",
+        "args": {
+          "meter_id": "M-102",
+          "reason": "Readings dropped 70 percent",
+          "due": "2026-12-20"
+        },
+        "status": "ok",
+        "result": "{\n  \"status\": \"scheduled\",\n  \"id\": 1\n}"
+      }
+    ],
+    "steps": 2
+  },
+  "declined": {
+    "answer": "The inspection request for meter M-102 could not be scheduled because the action was declined (or unconfirmed).",
+    "trace": [
+      {
+        "step": 1,
+        "tool": "create_inspection_request",
+        "args": {
+          "reason": "Readings dropped 70 percent",
+          "due": "2026-12-20",
+          "meter_id": "M-102"
+        },
+        "status": "blocked",
+        "result": "{\"error\": \"the user declined this action\"}"
+      }
+    ],
+    "steps": 2
+  }
+}
