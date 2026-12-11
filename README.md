@@ -509,11 +509,11 @@ ReAct-style loop (model → tool calls → observations → model) with `max_ste
 
 | # | Name | Role | Date and time |
 |---|---|---|---|
-| 1 | | DISCO revenue / SDO office staff | |
-| 2 | | Meter reader or field inspection staff | |
-| 3 | | Consumer who received a detection bill | |
-| 4 | | Faculty member (power distribution) | |
-| 5 | | Student from another team | |
+| 1 | TBD | DISCO revenue / SDO office staff | Week 12-TBD|
+| 2 | TBD | Meter reader or field inspection staff | Week 12-TBD |
+| 3 | TBD | Consumer who received a detection bill | Week 12-TBD |
+| 4 | TBD | Faculty member (power distribution) | Week 12-TBD |
+| 5 | TBD | Student from another team | Week 12-TBD |
 
 **Three questions for each user:**
 
